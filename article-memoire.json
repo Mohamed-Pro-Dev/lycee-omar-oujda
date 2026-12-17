@@ -1,0 +1,7 @@
+---
+layout: null
+record_type: lycee_article
+rank: 1
+story: {"id": "visite-academie", "section": "citoyennete", "date": "Vie du lycée", "fr": {"title": "La Marche verte, racontée depuis le lycée", "summary": "Un élève témoigne de la venue de la direction de l’Académie au lycée à l’occasion d’une récente commémoration de la Marche verte.", "body": ["Ce témoignage de la communauté scolaire retient un moment précis : pour cette commémoration, les élèves ont vu la direction de l’Académie venir à leur rencontre dans leur établissement.", "Pour replacer ce souvenir dans le temps long du lycée, le journal conserve aussi un reportage daté sur la cérémonie du cinquantième anniversaire en novembre 2025."]}, "en": {"title": "The Green March, remembered at school", "summary": "A student recalls the academy leadership visiting the lycée for a recent Green March commemoration.", "body": ["The visit is the detail that stood out in this account from the school community. The journal also carries a separately documented report on the fiftieth anniversary ceremony in November 2025."]}, "ar": {"title": "المسيرة الخضراء بعيون تلميذ من المؤسسة", "summary": "يروي تلميذ من الثانوية حضور إدارة الأكاديمية إلى المؤسسة خلال احتفال حديث بذكرى المسيرة الخضراء.", "body": ["تحتفظ هذه الشهادة بلحظة اللقاء داخل فضاء الثانوية. ويتضمن الأرشيف أيضاً تغطية مستقلة ومؤرخة لاحتفال الذكرى الخمسين في نونبر 2025."]}, "source": "Témoignage d’un élève du lycée", "url": ""}
+---
+{{ page.story | jsonify }}
